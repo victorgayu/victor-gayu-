@@ -1,6 +1,9 @@
-/Victor Gayu Landing.html / 301
-/Victor%20Gayu%20Landing.html / 301
-/private /Private Session.html 200
-/ /index.html 200
+# Páginas
+/                               /index.html               200
+/private                        /Private%20Session.html   200
 
-
+# URLs antiguas o alternativas
+/private-session                /private                  301
+/Victor%20Gayu%20Landing.html   /                         301
+/guest-spots                    /                         301
+/Guest%20Spots.html             /                         301
